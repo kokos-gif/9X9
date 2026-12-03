@@ -1,0 +1,27 @@
+# Local CLI sessions, authentication, conversations and installed runtime
+/.gpt-routing/
+/.claude-routing/
+/.room-chat/
+/.claude/
+/.codex/
+/.aws/
+/.ssh/
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.jsonl
+*.sqlite*
+*.lnk
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Track the room layout. Work in each room stays on this computer by default.
+/[A-I][1-9]_01/GPT/*
+!/[A-I][1-9]_01/GPT/.gitkeep
+/[A-I][1-9]_01/CLD/*
+!/[A-I][1-9]_01/CLD/.gitkeep
